@@ -1,0 +1,6 @@
+{
+  "name": "HireIQ",
+  "description": "An AI-powered recruitment platform featuring intelligent candidate resume parsing, ATS scoring, recruitment analytics, automated AI verdicting, and professional application letter builders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
